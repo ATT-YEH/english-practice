@@ -1,0 +1,406 @@
+word,asked,correct
+sober,1,1
+societal pressure,1,1
+the norm,1,1
+cherry-pick,1,1
+pivot,1,0
+revelation,1,0
+compliance,1,0
+politician/political/politics,1,1
+the number of deaths,1,1
+diligent,1,1
+script,1,0
+influx,1,0
+from scratch,1,1
+impatient,1,0
+the number of casualties,1,0
+at someone's disposal,1,1
+in excess of,1,1
+diligent,1,0
+script,1,0
+compliance(抄寫),1,1
+politics(抄寫),1,1
+dabble in,1,1
+compliance,1,0
+the number of casualties,1,0
+politician/political/politics,1,0
+pick on someone,1,1
+at someone's disposal,1,0
+in excess of,1,0
+scratch,1,1
+unpack,1,1
+catch someone's mood,1,1
+scalp,1,1
+diligent,1,0
+script,1,0
+dabble in,1,0
+compliance,1,0
+accuse someone of,1,1
+in isolation,1,1
+the number of casualties,1,0
+implicit trust,1,1
+politician/political/politics,1,0
+pick on someone,1,0
+at someone's disposal,1,0
+crux,1,1
+in excess of,1,0
+suspension,1,1
+surge in,1,1
+the number of casualties,1,0
+implicit trust,1,0
+politician/political/politics,1,0
+accuse someone of,1,0
+in isolation,1,0
+pick on someone,1,0
+at someone's disposal,1,0
+crux,1,0
+spot on,1,1
+to a fault,1,1
+ticks all the boxes,1,1
+let someone loose,1,1
+coherent,1,1
+dabble in,1,0
+in excess of,1,0
+compliance,1,0
+suspension,1,0
+parasite,1,0
+spot on,1,0
+influx,1,1
+to a fault,1,0
+tap into,1,0
+tick all the boxes,1,0
+bottleneck,1,0
+bandwidth,1,0
+coherent,1,0
+compelling,1,0
+from scratch,1,1
+dabble in,1,0
+impatient,1,1
+in excess of,1,0
+let someone loose,1,0
+scratch,1,1
+unpack,1,1
+parasite,1,1
+catch (a feeling),1,1
+spot on,1,1
+scalp,1,1
+scratch,1,1
+unpack,1,1
+parasite,1,0
+catch someone's mood,1,1
+spot on,1,0
+scalp,1,1
+influx,1,0
+diligent,1,1
+to a fault,1,0
+tap into,1,0
+tick all the boxes,1,0
+script,1,1
+influx,1,1
+diligent,1,1
+to a fault,1,1
+cherry-pick,1,1
+tap into,1,1
+in vain,1,1
+tick all the boxes,1,1
+surge,1,0
+sweep in,1,1
+casualty,1,0
+glance,2,2
+distress,1,1
+domestic,2,2
+ship,1,0
+bottleneck,1,1
+bandwidth,1,1
+coherent,1,1
+accuse,1,0
+in isolation,1,0
+pick on someone,1,0
+at someone's disposal,1,0
+compelling,1,1
+from scratch,1,1
+pivot,1,0
+take off,2,2
+dabble in,1,1
+impatient,2,2
+in excess of,1,1
+let someone loose,1,1
+fuzzy,3,3
+vulnerability,2,2
+novel,1,1
+assumption,1,1
+breather,1,1
+lean back,1,1
+emotional roller coaster,1,0
+terrified,1,1
+existential,1,1
+intellectual,1,1
+glance,1,0
+draw away,1,1
+surge,1,0
+troops,1,1
+mental shortcut,2,1
+recite,4,2
+align,4,1
+margin,5,3
+revelation,4,2
+clinical,7,4
+script,8,5
+internship,7,3
+facilitate,5,2
+integrity,3,2
+driven by,2,1
+jargon,3,2
+aerospace,3,2
+intertwined,9,5
+knack,6,3
+botanic garden,3,2
+potent,3,2
+circuit,4,3
+flaw,10,7
+imperfection,10,7
+footnote,11,8
+plagiarism,12,9
+tactic,8,6
+apprehension,5,4
+prosperity,5,4
+tailored,5,4
+deliberate,9,8
+reckless,10,9
+necessitate,11,11
+definitive,10,10
+renovation,8,8
+tremendous,7,7
+extraordinarily,7,7
+depict,6,6
+equitable,6,6
+compulsory,6,6
+advocate,6,6
+entomb,5,5
+spatial,5,5
+indigence,5,5
+mitigate,5,5
+esteem,5,5
+uphold,4,4
+incorporate,4,4
+spontaneously,4,4
+alchemy,4,4
+heterogeneous,4,4
+accord,4,4
+autonomy,4,4
+obtain,4,4
+tempt,4,4
+resist,4,4
+reject,4,4
+indulge,4,4
+crave,4,4
+intersperse,4,4
+convey,4,4
+gamification,4,4
+archive,4,4
+inherent,3,3
+confession,3,3
+zeal,3,3
+fragment,3,3
+delicacy,3,3
+degradation,3,3
+bold,3,3
+classification,3,3
+welfare,3,3
+clarification,3,3
+association,3,3
+pluck,3,3
+residence,3,3
+revise,3,3
+debunk,3,3
+induce,3,3
+delight,3,3
+feasible,3,3
+excessive,3,3
+co-opt,3,3
+squeaky,2,2
+acknowledge,3,3
+stimulate,2,2
+evolve,3,2
+vacuum,2,2
+downturn,2,2
+supplant,2,2
+hemisphere,2,2
+mistreatment,2,2
+chronic,2,2
+verbal,2,2
+principally,2,2
+neglected,2,2
+intrinsic,2,2
+marginalize,2,2
+peer,2,2
+recollection,2,2
+ruling,2,2
+appropriation,2,2
+controversy,2,2
+undermine,3,3
+recklessness,1,1
+think outside the box,1,1
+upsell,1,1
+conscious,1,1
+all over the place,1,1
+goosebumps,1,1
+impenetrable,1,1
+rational,1,1
+strain,1,1
+the never-never,1,1
+pay back,1,1
+throughout,2,2
+counterintuitive,1,1
+incentive,3,3
+contradicted,1,1
+sensible,1,1
+ordinary,1,1
+comprehensive,1,1
+omitted,1,1
+radical,1,1
+prominent,1,1
+partway,1,1
+urgent,1,1
+intricate,1,1
+basket spend,0,0
+rule out,1,1
+guilty pleasure,3,2
+occasionally,3,3
+everything in moderation,3,2
+biscuit,3,2
+scurvy,1,1
+voyage,4,3
+trauma,2,2
+hyper-vigilant,1,1
+be of the same mind,1,1
+confront,2,1
+resilient,2,2
+one-size-fits-all,2,1
+dietitian,1,1
+aerophobia,1,1
+claustrophobia,1,1
+neophobia,1,1
+hard-wired,4,2
+dodgy,3,3
+coriander,1,1
+component,1,1
+prawn,1,1
+collaborative,1,1
+decisive,1,1
+obsess,1,1
+refugee,1,1
+philanthropy,1,1
+navigate,2,1
+conversant,3,1
+privilege,3,2
+vernacular,1,1
+unremittingly,1,1
+increment,1,0
+unleash,1,1
+fortify,1,1
+distil,1,1
+stark,2,1
+fragile,1,1
+severe,3,2
+fertilizer,1,1
+methane,1,1
+chunk,2,1
+carbon emissions,1,1
+anxious,1,1
+divisive,1,1
+cross the line,1,1
+optimistic,1,1
+failure,1,1
+doodle,1,1
+sensation,5,3
+wander,7,5
+reliant,3,2
+spiky,3,3
+brim,1,1
+figment,1,0
+apply for,1,1
+difficulty,1,1
+intensify,1,1
+hunger,1,1
+not all it's cracked up to be,2,1
+turn your nose up at,1,1
+stressed,1,1
+modify,5,4
+intrusive,2,2
+replicate,5,3
+tummy,1,1
+dilemma,5,4
+independence,2,2
+keep + V-ing,2,2
+completely,1,1
+independent,1,1
+shiver,1,1
+lose,1,1
+loss,1,1
+out of whack,1,1
+pro- (something),2,1
+summit,1,1
+idiom,2,1
+catastrophic,1,1
+projection,1,1
+live/life,3,3
+deforestation,1,1
+social enterprise,1,1
+optical illusion,1,1
+something clicked in my mind,1,1
+put off,3,3
+anticipate,1,1
+compromise,2,1
+情境提取(證照),1,1
+情境提取(職涯),1,0
+chore,2,2
+division of labour,1,1
+pull your weight,1,1
+domestic,3,1
+cooperate,1,1
+corporate,1,1
+情境提取(果園),2,1
+recipient,1,0
+focal point,1,1
+get a pass,1,1
+don't get me wrong,1,1
+at the end of the day,1,1
+represent,1,1
+burden,1,1
+on the go,1,0
+be a rock,1,1
+nag,1,1
+perceive,1,1
+take on,1,1
+someone will see you now,1,1
+might,1,1
+relieve,1,1
+push back,1,1
+meet in the middle,1,1
+on the go,1,1
+三單(everyone),1,1
+assumption,1,1
+perceive,1,1
+alleviate,1,1
+gastric,1,1
+distress,1,0
+bring on,1,1
+insistent,1,0
+rather,1,1
+appraise,1,1
+spike,1,1
+emotional roller coaster,1,1
+terrified of,1,1
+glance at,1,1
+distress,1,0
+insistent,1,1
+rather,1,1
+commit,3,2
+commute,1,1
+explicit,1,1
+implicit,2,1
+immersion,1,1
+promising,1,1
+one particular,1,1
+distress,1,1

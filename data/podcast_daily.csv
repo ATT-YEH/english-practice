@@ -1,0 +1,70 @@
+date,episode,blind_listen_score,words_added,errors_total,err_spelling,err_collocation,err_grammar,notes,relisten_1,relisten_2
+2026-07-11,BBC 6ME — Should we cycle more?,3,4,5,2,1,2,take efforts → make efforts,07-22,2026-08-10
+2026-07-12,BBC 6ME — Rude emails (incivility),3,4,12,4,4,4,discuss不加about;stop/consider+V-ing;convey是動詞,07-23,2026-08-20
+2026-07-13,BBC 6ME — Stress-free family meals,3,0,12,5,4,3,help+原形V;instead of+Ving;累犯:雙重觀點開頭,07-30,2026-09-01
+2026-07-14,BBC 6ME — Limiting screen time,4,2,11,3,4,4,keep away from;spend time不是use time;thier累犯,08-04,2026-10-01
+2026-07-15,BBC 6ME — How advertisers make us spend money,3,4,10,2,6,2,effect是名詞affect是動詞;advertise的人是advertiser;integrity是名詞(舊表標錯),08-05,
+2026-07-16,BBC 6ME — What's in a footballer's brain?,3,4,9,1,5,3,even though不是even;make/help/allow後的動詞形;margin不用於實體邊緣,08-08,
+2026-07-18,BBC 6ME — The power of poetry,2,4,10,1,4,5,so...that不是too...that;jargon不可數;there is nothing;抽象主題帶稿重聽,,
+2026-07-19,BBC 6ME — Living with debt,3.5,3,12,4,4,4,漏not語意翻轉;被動要有was;afford/avoid及物不加介系詞,,
+2026-07-20,BBC 6ME — Making cities feel quieter,3,3,12,1,5,6,so+adj+that三度累犯;think後子句要有it;a variety of,08-11,
+2026-07-21,BBC 6ME — How reading shapes your brain,3.5,3,11,1,4,6,漏were累犯;間接問句不倒裝;revelation是名詞動詞是reveal;politics≠policy,2026-08-09,
+2026-07-22,BBC 6ME — Searching for life on another planet,3.5,1,11,1,3,7,whether不是if;there is不是there has;despite+名詞although+子句;recite二連敗,07-31,
+2026-07-23,BBC 6ME — Should we eat ultra-processed food?,3.5,6,13,1,6,6,either≠both;stop/prevent+from+Ving;guilty pleasure是享受不是suffer;so...that畢業,07-24,
+2026-07-24,BBC 6ME — Children in warzones,2.5,5,14,3,4,7,被動漏be累犯;avoid及物再犯;confront及物不加with;make+受詞+adj不加be,07-25,
+2026-07-25,BBC 6ME — Why are we all so stressed?,4,1,12,0,4,8,及物動詞家族結案;漏is又現;long way不是long path;拼字首次掛零,07-27,
+2026-07-27,BBC 6ME — Love the foods you hate,3,9,13,1,5,7,whether/there is同句二連錯;disgusted≠disgusting(-ed/-ing情緒形容詞);hard-wired是天生內建,07-28,
+2026-07-28,TED — What's your leadership language?,2.5,5,15,3,6,6,TED未分級難度跳級;anxiety名詞anxious形容詞;politic三犯;increment不用於技能,07-29,
+2026-07-29,BBC 6ME — The future of food,2,5,9,1,4,4,狀態差仍完成;anxiety→anxious又滑;stark/severe/chunk用法場景,07-30,
+2026-07-30,復聽日 — Screen time & Future of food,—,0,13,2,3,8,復聽×2;三單首日全過;conversant漏am;詞性家族浮現(optimism/failure/anxious),N/A,N/A
+2026-07-31,BBC 6ME — The Enhanced Games,3,2,14,1,6,7,詞性家族三連爆(difficult/intense/tactic);apply for;cite≠recite,08-01,2026-08-16
+2026-08-01,TED — How doodling unlocks your imagination,2.5,5,14,1,6,7,wander不及物;figment只用於a figment of imagination;stressed≠stressful;live≠life三犯,08-02,2026-08-13
+2026-08-02,BBC 6ME — Are saunas good for you?,3,2,9,0,4,5,financial independence詞性;keep+Ving;used to go過去習慣;拼字再次掛零,08-03,2026-08-12
+2026-08-03,BBC 6ME — Weight loss drugs,2.5,5,13,1,6,6,動名詞當主詞;in case+子句;dilemma配whether to;詞性家族三犯(healthy/everyday/totally),08-04,2026-08-11
+2026-08-04,復聽日 — Weight loss drugs & Screen time,—,0,4,0,1,3,sensation三連錯終結;lose≠loss;stay in Australia;拼字掛零,N/A,N/A
+2026-08-05,BBC 6ME — How do we adapt to the cold?,3,1,9,1,4,4,facilitate受詞要過程不是狀態;人用who不用that;turn thirty不用into,08-07,2026-08-10
+2026-08-07,BBC 6ME — How do climate scientists make predictions?,2,6,12,3,5,4,economic≠economical;idiom定義;間接問句不倒裝再犯;live≠life四犯,08-08,2026-08-09
+2026-08-08,復聽日 — Climate predictions & Footballer's brain,—,0,4,0,2,2,live/life四犯結案;facilitate三連錯冰兩天;間接問句要練子句語序,N/A,N/A
+2026-08-09,復聽日 — Climate predictions & How reading shapes your brain,—,0,6,0,2,4,無提示自由書寫首次;think後子句要有it;was+原形;concerned,N/A,N/A
+2026-08-10,復聽日 — 舊詞鞏固 (Cold & Cycling),—,0,9,1,4,4,clinical/revelation/margin/script四個低分字全數雪恥;replicate是動詞,N/A,N/A
+2026-08-11,復聽日 — 提取練習 (Weight loss & Quieter cities),—,0,11,0,5,6,無提示提取:2/3成功;replicate用於實驗非文件;knack for不是of;拼字掛零,N/A,N/A
+2026-08-12,BBC 6ME — Should we pay more for chocolate?,3,2,13,1,6,6,by+Ving;after+Ving;politic四犯;evolve時間表達;前老闆來電!,08-12,2026-08-13
+2026-08-13,復聽日 — Chocolate & Doodling,—,0,0,0,0,0,純復聽日;無書寫練習,N/A,N/A
+2026-08-14,BBC 6ME — Why are some animals black and white?,3,3,11,1,5,5,facilitate三連錯後出獄;keep+Ving再犯;compromise on something;put off三義全中,08-16,2026-08-19
+2026-08-16,情境提取日 — 證照與職涯敘事,—,0,7,1,4,2,compromise/keep+Ving雙雙結案;realize≠learn;relate to,N/A,N/A
+2026-08-17,"TED — What to do when you get ""layered"" at work",2.5,0,4,0,2,2,get layered=被插一層主管;discusses三單;think that much about,,
+2026-08-19,BBC 6ME — Who does the housework?,3,4,8,1,3,4,cooperate≠corporate;I think it's important;have to+原形,08-20,2026-08-22
+2026-08-20,復聽日 — Rude emails & Who does the housework,—,0,0,0,0,0,純復聽日;無書寫練習,N/A,N/A
+2026-08-22,復聽日 — 果園情境提取 (Housework & Family meals),—,0,6,0,3,3,cooperate/corporate結案;情境提取:流程完整但目標字未上場;picker職稱名詞,N/A,N/A
+2026-08-24,Michael Jordan — Hall of Fame Speech (1-8min),2,2,7,1,3,3,演講類難度高於TED;recipient/receive;domestic欠三天結清,,
+2026-08-25,Michael Jordan — Hall of Fame Speech (8-16min),2.5,10,11,0,4,7,三單連環漏(has/cares/nags/represents);on the go是述語;拼字掛零,,
+2026-08-26,Michael Jordan — Hall of Fame Speech (16min-end),3,2,3,0,2,1,自評2→2.5→3同講者遞增;make progress不是get;副詞位置,,
+2026-08-27,Edge of Tomorrow (0-4min),2,5,9,0,4,5,電影無字幕新難度;comply with不是compliant;by+Ving;relieves三單,,
+2026-08-30,Edge of Tomorrow (4-8min),3,3,8,2,4,2,surge動詞不接in;send ground troops;will+原形,,
+2026-09-07,BBC 6ME — Sharing the road with driverless cars,3,1,5,0,2,3,glance at不是of;driverless cars are(泛指複數);三單/時態,,
+2026-09-10,DHH #501 (10-15min),2.5,6,10,1,5,4,科技podcast無腳本;terrified of用於恐懼對象非創傷;emotional roller coaster主詞要人,,
+2026-09-14,DHH #501 (15-20min),3,3,9,2,3,4,fuzzy三義全中;one of the+複數名詞;vulnerabilities in;hear of,,
+2026-09-17,Breaking Bad S5E2 (0-10min),2.5,6,8,0,3,5,美劇語域偏口語;insistent詞性;distress搭配;bring on不再加on,,
+2026-09-18,BBC 6ME — Is rejection good for us?,4,2,9,2,3,4,自評4分(6ME第二次);comply with再犯;distressed形容詞形;phase≠phrase,,
+2026-09-19,BBC 6ME — Can apps teach you a language?,3,8,12,2,5,5,when it comes to;politic五犯(politician);commit to+Ving;比較對象要一致,,
+2026-09-22,BBC 6ME — Climate change and extreme weather,3,3,10,2,4,4,weather≠whether;surge in(價格);the number of+複數;grow up≠rise,,
+2026-09-23,DHH #501 (20-25min),3,6,11,3,5,3,ship被動;accuse someone of;in isolation不接of;workflow/their own/no matter分寫,,
+2026-09-24,DHH #501 (25-35min),2,11,13,3,6,4,pick on不是pick up on;at someone's disposal要be動詞;crux≠pivot point;even though,,
+2026-09-25,DHH #501 (35-40min),2,9,8,2,4,2,let+原形;autobiography;cherry-pick三單;to a fault多配honest/generous,,
+2026-09-27,BBC 6ME — Why do we itch?,4,6,6,0,3,3,自評4分(6ME第三次);discusses三單;unpack for others;dandruff=頭皮屑,09-29,
+2026-09-28,TED — How to break through fear and become a leader,3,0,9,1,4,4,十筆清帳9/10;politic五犯結案;ship被動未過,,
+2026-09-29,復聽日 — Why do we itch? (出庫站首戰),—,0,11,1,5,5,提取2/7重考6/7;influx≠surge;accused of不是as;現在完成式不配明確過去時間,N/A,N/A
+2026-09-30,復聽日 — 出庫站第二輪,—,0,10,1,4,5,提取4/6重考2/6;influx是名詞句型固定;to a fault不加too;三單提醒過仍漏,N/A,N/A
+2026-10-01,復聽日 — Screen time(出庫站第三輪),—,0,14,2,6,6,提取3/15;主動詞彙破口量化;parasite on;to A fault;dabble不配be,,
+2026-10-05,出庫站第五輪(第二關開張),—,0,8,1,4,3,第一關四支紅旗全拔;第二關1/9;surge in首度進最後一關,,
+2026-10-06,出庫站第六輪,—,0,11,2,4,5,accuse/in isolation紅旗拔除;pick UP on再犯;politics三犯;間接問句倒裝回鍋,,
+2026-10-07,出庫站第七輪,—,0,11,3,4,4,首批4字通過D+7進最後一關;pick on/dabble紅旗拔除;compliance四犯politics四犯,,
+2026-10-08,出庫站第八輪,—,0,8,3,2,3,from scratch進最後一關;at disposal/in excess of零件修完;impatient≠inpatient;拼字錯回升,,
+2026-10-10,出庫站第九輪(工具12題+造句7題),—,0,6,1,3,2,5字進最後一關D+21;背誦題3/3;diligent漏be;工具翻牌bug已修,,
+2026-10-11,出庫站第十輪,—,0,7,0,4,3,politics五犯終結;the number of三零件全中;diligent修好;compliance改用with規則,,
+2026-10-12,BBC 6ME — Why does heartbreak hurt so much?,3,3,6,1,3,2,恢復輸入;oriented towards介系詞疊;abroad≠aboard二犯;原句欄未填,,
+2026-10-13,BBC 6ME — Are people drinking less alcohol?,3,4,5,0,3,2,首次帶原句入庫;comply在真實輸出中自發出現→提前解凍;拼字掛零,,
+2026-10-14,出庫站 — 4/4 全對 + 復聽×2,—,0,2,0,1,1,compliance解凍後首次自由造句用對;dabble/pick on進D+21,,
+2026-10-16,出庫站 — 工具9題,—,0,—,—,—,—,過5/9;at disposal與in excess of進D+21;最後一關累積18字,,
+2026-10-19,出庫站 — 5題提取,—,0,—,—,—,—,5/5提取;in isolation介系詞首次正確;the number of三零件+去掉up,,
+2026-10-20,The Daily Aus — Greens misconduct allegations,2.5,5,9,0,4,5,首次聽澳洲本地新聞;主題/想法兩欄首次填寫;dive into⟷dabble in自發對比;inquiry/timely詞性,,
