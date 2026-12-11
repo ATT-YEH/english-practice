@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 VOCAB = ROOT / "data" / "vocab.csv"
 LOG = ROOT / "data" / "quiz_log.csv"
+GROUPS = ROOT / "data" / "groups.csv"
 
 VOCAB_HEADER = ["word", "meaning", "freq", "priority", "source", "pos",
                 "legacy_asked", "legacy_correct", "added"]
@@ -58,6 +59,32 @@ def append_log(entries):
         if new:
             w.writeheader()
         w.writerows(entries)
+
+
+def load_groups():
+    """題組：{group_id: {"name": str, "ladders": [{"ladder","words","focus"}], "words": [...]}}
+
+    同字根、同規則、或互相搶線的字要一起出，不要單獨出（專案出題規則 #3）。
+    groups.csv 一列 = 一條階梯；focus 欄寫明「競爭者是誰」，出題時要把它寫進題目。
+    """
+    if not GROUPS.exists():
+        return {}
+    out = {}
+    with open(GROUPS, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            gid = (r.get("group_id") or "").strip()
+            if not gid:
+                continue
+            g = out.setdefault(gid, {"name": r.get("group_name", "").strip(),
+                                     "ladders": [], "words": []})
+            words = [w.strip() for w in (r.get("words") or "").split(";") if w.strip()]
+            g["ladders"].append({"ladder": (r.get("ladder") or "").strip(),
+                                 "words": words,
+                                 "focus": (r.get("focus") or "").strip()})
+            for w in words:
+                if w not in g["words"]:
+                    g["words"].append(w)
+    return out
 
 
 def stats():

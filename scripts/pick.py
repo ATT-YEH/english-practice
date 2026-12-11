@@ -9,6 +9,8 @@
   python scripts/pick.py            # 預設 15 題
   python scripts/pick.py -n 20 --seed 1
   python scripts/pick.py --source BBC   # 只從某來源挑
+  python scripts/pick.py --group contract   # 整組出題（同階梯的字一起出）
+  python scripts/pick.py --list-groups
   python scripts/pick.py --json     # 給程式/Claude 用
 """
 import argparse
@@ -16,7 +18,7 @@ import datetime as dt
 import json
 import random
 
-from lib import FREQ_WEIGHT, freq_key, stats
+from lib import FREQ_WEIGHT, freq_key, load_groups, norm, stats
 
 
 def score(s, today):
@@ -60,21 +62,57 @@ def score(s, today):
     return base * fw, why
 
 
+def show_group(g, st):
+    """印出題組的階梯與搶線點，並標出還沒入庫的字。"""
+    print(f"## 題組：{g['name']}\n")
+    for L in g["ladders"]:
+        marks = [w if norm(w) in st else f"{w}(未入庫)" for w in L["words"]]
+        print(f"**{L['ladder']}**　{' · '.join(marks)}")
+        if L["focus"]:
+            print(f"　{L['focus']}")
+        print()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("-n", type=int, default=15)
     ap.add_argument("--seed", type=int)
     ap.add_argument("--source", help="只挑 source 欄含此字串的單字")
+    ap.add_argument("--group", help="只挑某個題組的字（見 data/groups.csv）")
+    ap.add_argument("--list-groups", action="store_true")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
+
+    groups = load_groups()
+    st = stats()
+
+    if args.list_groups:
+        print("題組（python scripts/pick.py --group <id>）\n")
+        print("| id | 題組 | 階梯 | 字數 |\n|---|---|---|---|")
+        for gid, g in groups.items():
+            print(f"| {gid} | {g['name']} | {len(g['ladders'])} | {len(g['words'])} |")
+        return
+
+    want = None
+    if args.group:
+        g = groups.get(args.group)
+        if not g:
+            raise SystemExit(f"沒有題組 {args.group}；可用：{', '.join(groups) or '（無）'}")
+        want = {norm(w) for w in g["words"]}
+        if not args.json:
+            show_group(g, st)
 
     rng = random.Random(args.seed)
     today = dt.date.today()
     pool = []
-    for s in stats().values():
+    for s in st.values():
         if args.source and args.source.lower() not in (s["source"] or "").lower():
             continue
+        if want is not None and norm(s["word"]) not in want:
+            continue
         sc, why = score(s, today)
+        if want is not None:
+            sc = max(sc, 0.1)  # 題組指定的字一律可出，不因邊緣/剛練過被濾掉
         if sc > 0:
             pool.append((sc, why, s))
 

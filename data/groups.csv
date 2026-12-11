@@ -1,0 +1,9 @@
+group_id,group_name,ladder,words,focus
+contract,合約條款,一 生命週期,commencement;probation;give notice;termination;redundancy,時間軸 commencement→probation→notice→termination；⚠️搶線點 termination(統稱)／resignation(自己辭)／redundancy(職位消失，有法定資遣費)三者分清
+contract,合約條款,二 權利義務,entitled;obligation;statutory;compliance;casual employment,對稱 entitled TO(有權) ↔ obligation TO(有義務)；statutory(法定不可剝奪) ↔ contractual(合約給的可協商)；⚠️介系詞 entitled TO／comply WITH
+contract,合約條款,三 錢,remuneration;fortnightly;nominate;compensation;in lieu of;accrue,⚠️compensation 賠償 vs 美式薪酬(澳洲用 remuneration)；fortnightly 不可寫 biweekly(歧義)；payment in lieu of notice 代通知金
+contract,合約條款,四 樣板語,governed by;jurisdiction;party;submit to;interpretation;constitute;clause,⚠️整組都是「看起來懂、其實是別的意思」：party=當事人非派對／submit to=服從非提交／govern=規範非統治
+contract,合約條款,五 違規爭議,misconduct;harassment;breach;dispute;compliance;subcontracting,⚠️dispute 名詞重音在前、動詞在後；comply WITH 介系詞不可省；harassment 拼字(已知對撞 harness)
+legal-ladder,法律四階,程序階梯,inquiry;allegation;accuse;charge;convict,⚠️介系詞分家才是搶線主因：inquiry INTO／allegation OF／accuse sb OF／charge sb WITH／convict sb OF
+legal-ladder,法律四階,旁支,suspected;alleged;smear campaign;witch hunt,媒體法律自保用語：suspected／alleged／allegedly；smear campaign AGAINST
+verb-to-noun,同字根詞性,動詞轉名詞,comply;inflation;allege;reinstatement;bankruptcy,檢查法：這一格前面有 a／the／of／所有格嗎？有就要名詞
