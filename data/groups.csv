@@ -1,5 +1,5 @@
 group_id,group_name,ladder,words,focus
-contract,合約條款,一 生命週期,commencement;probation;give notice;termination;redundancy,時間軸 commencement→probation→notice→termination；⚠️搶線點 termination(統稱)／resignation(自己辭)／redundancy(職位消失，有法定資遣費)三者分清
+contract,合約條款,一 生命週期,commencement;probation;give notice;termination;resignation;redundancy,時間軸 commencement→probation→notice→termination；⚠️搶線點 termination(統稱)／resignation(自己辭)／redundancy(職位消失，有法定資遣費)三者分清
 contract,合約條款,二 權利義務,entitled;obligation;statutory;compliance;casual employment,對稱 entitled TO(有權) ↔ obligation TO(有義務)；statutory(法定不可剝奪) ↔ contractual(合約給的可協商)；⚠️介系詞 entitled TO／comply WITH
 contract,合約條款,三 錢,remuneration;fortnightly;nominate;compensation;in lieu of;accrue,⚠️compensation 賠償 vs 美式薪酬(澳洲用 remuneration)；fortnightly 不可寫 biweekly(歧義)；payment in lieu of notice 代通知金
 contract,合約條款,四 樣板語,governed by;jurisdiction;party;submit to;interpretation;constitute;clause,⚠️整組都是「看起來懂、其實是別的意思」：party=當事人非派對／submit to=服從非提交／govern=規範非統治
