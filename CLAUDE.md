@@ -44,7 +44,7 @@
 3. **出題時一定要把 `focus` 裡的競爭者明白寫進題目**，不要假裝它不存在 —— 使用者最大的錯誤群是「近似字對撞」（harness/harassment、charge with/accuse of），把對手挑明才有效。
 4. 批改、`record.py` 記錄、`report.py`、commit push，跟一般出題一樣。
 
-目前題組：`contract`（合約條款，5 條階梯 29 字）、`economy`（央行財經，4 條階梯 22 字）、`legal-ladder`（法律四階）、`verb-to-noun`（同字根詞性）。
+目前題組：`contract`（合約條款，5 條階梯 29 字）、`economy`（央行財經，4 條階梯 22 字）、`stress-shift`（名動同形的重音，2 條階梯 4 字）、`legal-ladder`（法律四階）、`verb-to-noun`（同字根詞性）。
 新增題組就在 `data/groups.csv` 加列，不用改程式；`words` 欄用 `;` 分隔，字必須已在 vocab.csv（沒入庫的會標「(未入庫)」）。
 
 ### 「新增單字」（使用者貼字、或從 podcast/新聞內容挑字）
