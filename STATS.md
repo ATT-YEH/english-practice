@@ -1,6 +1,6 @@
 # 英文練習統計
 
-_自動產生於 2026-12-16，請勿手改（跑 `python scripts/report.py`）_
+_自動產生於 2026-12-20，請勿手改（跑 `python scripts/report.py`）_
 
 ## 總覽
 
