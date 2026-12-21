@@ -4,6 +4,13 @@ contract,合約條款,二 權利義務,entitled;obligation;statutory;compliance;
 contract,合約條款,三 錢,remuneration;fortnightly;nominate;compensation;in lieu of;accrue,⚠️compensation 賠償 vs 美式薪酬(澳洲用 remuneration)；fortnightly 不可寫 biweekly(歧義)；payment in lieu of notice 代通知金
 contract,合約條款,四 樣板語,governed by;jurisdiction;party;submit to;interpretation;constitute;clause,⚠️整組都是「看起來懂、其實是別的意思」：party=當事人非派對／submit to=服從非提交／govern=規範非統治
 contract,合約條款,五 違規爭議,misconduct;harassment;breach;dispute;compliance;subcontracting,⚠️dispute 名詞重音在前、動詞在後；comply WITH 介系詞不可省；harassment 拼字(已知對撞 harness)
+world-news,國際衝突與外交,一 衝突升溫,confrontation;troops;casualty;might;disarm;mobilisation;relieve,⚠️casualty ＝ 傷亡者（含傷者，不是只有死者；只指死亡用 fatalities）；troops 永遠複數；might 在這裡是名詞「軍力」不是助動詞；relieve pressure **ON** something
+world-news,國際衝突與外交,二 外交手段,ambassador;expulsion;sanctions;vow;call for;measure,⚠️ambassador **TO** 某國 vs embassy **IN** 某城市；sanctions（複數）＝制裁，sanction（單數動詞）＝批准，自身反義；expel→expulsion（-pel→-pulsion）；measure ＝ 措施不是測量
+world-news,國際衝突與外交,三 群眾行動,protest;mass;stage;authorities;reverse;on all fronts,⚠️protest 名詞重音在前、動詞在後；stage ＝ 舉行發動，不是舞台；the authorities 永遠複數；reverse a decision ＝ 撤回推翻，不是倒車
+world-news,國際衝突與外交,四 監控與規避,surveillance;circumvent;compromised;breach;detect;amid,⚠️compromised ＝ 遭入侵／受損，不是「妥協」—— 照中文直覺會把整句讀反；surveillance 發音 sur-VAY-lenss；circumvent 比 avoid 正式，暗示鑽漏洞；was detected 的 be 不可省
+media-spin,輿論操作,一 抹黑與反擊,smear campaign;witch hunt;denounce;vindication;scathing,⚠️smear campaign **AGAINST** sb；vindication（證明清白、證明自己是對的）vs vindictive（報復心重）—— 拼字近意思遠；scathing 語氣極強，unscathed ＝ 毫髮無傷
+media-spin,輿論操作,二 定調與操盤,frame;orchestrate;dub;mouthpiece;critique,⚠️整組都是比喻義：frame **AS** ＝ 定調（單獨用在人身上 ＝ 陷害）／orchestrate ＝ 幕後策劃（原義編曲，偏負面）／dub ＝ 冠上名號（不是配音）／mouthpiece ＝ 喉舌（強烈貶義）／critique 中性，要靠形容詞定調
+media-spin,輿論操作,三 立場轉彎,U-turn;pushback;push back;outgoing;incumbent;reinstatement,⚠️動詞分寫 push back、名詞合寫 pushback（同規律 break down→breakdown、set up→setup）；outgoing ＝ 即將卸任的（暗示他無所顧忌才敢說）↔ incumbent ＝ 現任的；U-turn 帶「出爾反爾」意味
 stress-shift,名動同形的重音,一 重音位移（名前動後）,protest;dispute,⚠️名詞重音在前、動詞在後：a PRO-test（抗議活動）／ to pro-TEST（抗議）；a DIS-pute ／ to dis-PUTE。同規則：record·present·conflict·increase·contrast·object·permit·export·import·survey·progress
 stress-shift,名動同形的重音,二 重音不動只換尾音,delegate;advocate,⚠️這組重音都在前，差在字尾母音：名詞 /ət/ 弱化（DEL-i-gət）／動詞 /eɪt/ 飽滿（DEL-i-geyt）。同規則：estimate·separate·graduate·associate·moderate·duplicate。⚠️跟階梯一是不同規則，別套錯
 economy,央行財經,一 數字怎麼動,surge;spike;influx;figures;consecutively;granular;in excess of,⚠️三個「變多」分家：surge(力道強可持續，a surge IN)／spike(陡升又陡降，a spike IN)／influx(從外部流進來，an influx OF)；figures 在新聞裡＝數據非人物
